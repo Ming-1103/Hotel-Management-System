@@ -1,0 +1,3 @@
+Room ID: 1, Floor: 1, Type: Suite, Price: 100.00, Status: available, Clean: cleaned, No Guest
+Room ID: 2, Floor: 2, Type: Double, Price: 200.00, Status: available, Clean: unclean, No Guest
+Room ID: 3, Floor: 3, Type: Single, Price: 50.00, Status: available, Clean: cleaned, No Guest

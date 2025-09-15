@@ -1,0 +1,2 @@
+GuestID:1,TransactionID:TXN9976821,Date:2025-05-04T20:35:19.9806552,Amount:200.0,Method:QR,QRPayment:true
+GuestID:2,TransactionID:TXN6032812,Date:2025-05-04T20:36:56.032812,Amount:600.0,Method:Cash,CashReceived:610.0,Change:10.0

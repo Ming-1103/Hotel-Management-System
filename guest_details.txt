@@ -1,0 +1,2 @@
+Guest ID: 1, Name: Jiaming, Contact: 123-4567890, No Room Booked, Payments: 1
+Guest ID: 2, Name: chunyi, Contact: 321-4567890, No Room Booked, Payments: 1

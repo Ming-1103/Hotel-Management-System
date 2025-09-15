@@ -1,0 +1,2 @@
+Booking ID:1,Guest ID:1,Room ID:1,Check In Date:2025-12-12,Check Out Date:2025-12-14,Total Price:200.00,Status:Completed
+Booking ID:2,Guest ID:2,Room ID:2,Check In Date:2025-12-12,Check Out Date:2025-12-15,Total Price:600.00,Status:Completed
